@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "models": {
+    "ling-3.2-air": {
+      "weights": {
+        "source": {
+          "hf": "bartowski/Ling-3.2-air-GGUF",
+          "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+        },
+        "include": [
+          "Ling-3.2-air-Q4_K_M/*"
+        ],
+        "exclude": [],
+        "files": [
+          {
+            "path": "Ling-3.2-air-Q4_K_M/Ling-3.2-air-Q4_K_M-00001-of-00003.gguf",
+            "size": 39487785152,
+            "sha256": "ff8db6ab125f99429e8b71b2deea8e7f874665bc0ac1d2f433bae0e26d645106"
+          },
+          {
+            "path": "Ling-3.2-air-Q4_K_M/Ling-3.2-air-Q4_K_M-00002-of-00003.gguf",
+            "size": 39759067840,
+            "sha256": "eb9d2589ed048177effddf9e81e8cdd396626f826871c269e610692b094bf1f5"
+          },
+          {
+            "path": "Ling-3.2-air-Q4_K_M/Ling-3.2-air-Q4_K_M-00003-of-00003.gguf",
+            "size": 1147331328,
+            "sha256": "a23be9904fc1186cd025801a6ac3877e5a478a93b2d743b4b5040308c6b7774f"
+          }
+        ]
+      },
+      "mmproj": {
+        "source": {
+          "hf": "bartowski/Ling-3.2-air-GGUF",
+          "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+        },
+        "include": [
+          "mmproj-Ling-3.2-air-f16.gguf"
+        ],
+        "exclude": [],
+        "files": [
+          {
+            "path": "mmproj-Ling-3.2-air-f16.gguf",
+            "size": 874635264,
+            "sha256": "e84f2f9abeec73dd876a5a4ed1e0181224df0f2343e37675aa302ccf2222955b"
+          }
+        ]
+      }
+    },
+    "ling-3.2-air-q4kl": {
+      "weights": {
+        "source": {
+          "hf": "bartowski/Ling-3.2-air-GGUF",
+          "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+        },
+        "include": [
+          "Ling-3.2-air-Q4_K_L/*"
+        ],
+        "exclude": [],
+        "files": [
+          {
+            "path": "Ling-3.2-air-Q4_K_L/Ling-3.2-air-Q4_K_L-00001-of-00003.gguf",
+            "size": 39874425376,
+            "sha256": "aab9187430ffc908619000d8ae960d584e9331ac77a1ae0532a22a25dead85a1"
+          },
+          {
+            "path": "Ling-3.2-air-Q4_K_L/Ling-3.2-air-Q4_K_L-00002-of-00003.gguf",
+            "size": 39501307776,
+            "sha256": "12622e6f2434b3bdd7d7c69a3d1010f04212d3137649337f16d9837ca9806675"
+          },
+          {
+            "path": "Ling-3.2-air-Q4_K_L/Ling-3.2-air-Q4_K_L-00003-of-00003.gguf",
+            "size": 7239128288,
+            "sha256": "48483e0b6872def014596a5f171e78e8839b5997097bdff62a19fbfe6ec80f19"
+          }
+        ]
+      },
+      "mmproj": {
+        "source": {
+          "hf": "bartowski/Ling-3.2-air-GGUF",
+          "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+        },
+        "include": [
+          "mmproj-Ling-3.2-air-f16.gguf"
+        ],
+        "exclude": [],
+        "files": [
+          {
+            "path": "mmproj-Ling-3.2-air-f16.gguf",
+            "size": 874635264,
+            "sha256": "e84f2f9abeec73dd876a5a4ed1e0181224df0f2343e37675aa302ccf2222955b"
+          }
+        ]
+      }
+    }
+  }
+}

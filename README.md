@@ -33,6 +33,15 @@ plus `mmproj-Ling-3.2-air-f16.gguf` (835 MiB `ling3vl` vision sidecar, auto-disc
 when placed alongside the model or passed via `--mmproj`).
 Compatible with `Xylolabs/Ling-3.2-air-GGUF` (`Q4_K_M`, `Q5_K_M`) as well.
 
+`gufo model install ling-3.2-air` installs the recommended `Q4_K_M` with the
+projector; `gufo model install ling-3.2-air-q4kl` installs bartowski's
+`Q4_K_L` instead (80.7 GiB). `Q4_K_L` keeps more routed experts in `Q6_K`
+(down projections of layers 11, 12, 17, 23 and 29, up and down of layers 31 to
+40, where `Q4_K_M` has `Q4_K` or `Q5_K`) and layer 5's up projection in `Q8_0`;
+it uses no tensor type `Q4_K_M` lacks. Both are pinned in `models.lock.json`.
+Serve with `--model <id>`, plus the `--mmproj` path the install prints for
+image input.
+
 ## Benchmarks on AMD Strix Halo (`gfx1151`, ROCm 10.1)
 
 ### `gufo bench` (GPU-only, `bartowski/Ling-3.2-air-GGUF:Q4_K_M`, Vision enabled, `mtp=off`)
