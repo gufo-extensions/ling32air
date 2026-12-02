@@ -45,6 +45,74 @@
       "help": "Most tokens embedded MTP (blk.42) drafts per step, 1 to 7 (default 2)"
     }
   ],
+  "models": [
+    {
+      "id": "ling-3.2-air",
+      "provider": "ling32air",
+      "license": "mit",
+      "description": "inclusionAI Ling-3.2-air 124B-A5.5B, bartowski Q4_K_M GGUF (three shards, embedded MTP layer) with the F16 vision projector",
+      "components": [
+        {
+          "role": "weights",
+          "option": "--model",
+          "install": "required",
+          "source": {
+            "hf": "bartowski/Ling-3.2-air-GGUF",
+            "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+          },
+          "include": [
+            "Ling-3.2-air-Q4_K_M/*"
+          ],
+          "entry": "Ling-3.2-air-Q4_K_M/Ling-3.2-air-Q4_K_M-00001-of-00003.gguf"
+        },
+        {
+          "role": "mmproj",
+          "option": "--mmproj",
+          "install": "default",
+          "source": {
+            "hf": "bartowski/Ling-3.2-air-GGUF",
+            "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+          },
+          "include": [
+            "mmproj-Ling-3.2-air-f16.gguf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ling-3.2-air-q4kl",
+      "provider": "ling32air",
+      "license": "mit",
+      "description": "inclusionAI Ling-3.2-air 124B-A5.5B, bartowski Q4_K_L GGUF (more Q6_K experts, three shards, embedded MTP layer) with the F16 vision projector",
+      "components": [
+        {
+          "role": "weights",
+          "option": "--model",
+          "install": "required",
+          "source": {
+            "hf": "bartowski/Ling-3.2-air-GGUF",
+            "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+          },
+          "include": [
+            "Ling-3.2-air-Q4_K_L/*"
+          ],
+          "entry": "Ling-3.2-air-Q4_K_L/Ling-3.2-air-Q4_K_L-00001-of-00003.gguf"
+        },
+        {
+          "role": "mmproj",
+          "option": "--mmproj",
+          "install": "default",
+          "source": {
+            "hf": "bartowski/Ling-3.2-air-GGUF",
+            "revision": "2073edb5da4296cb37b334584b858aa6141e352f"
+          },
+          "include": [
+            "mmproj-Ling-3.2-air-f16.gguf"
+          ]
+        }
+      ]
+    }
+  ],
   "targets": {
     "gufo_ling32air": {
       "requires": []
